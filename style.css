@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: black !important;
+    color: white;
+}
+
+
+.header {
+    display: flex;
+    height: 70px;
+    align-items: center;
+    background-color: #272C3D;
+}
+
+.header__nav {
+   width: 70px;
+   margin-right: 0px;
+
+}
+
+.header__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header__nav-link {
+    color: white;
+}
+
+.header__nav-link:hover {
+    color: orange;
+}
+
+.header__controls {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header__search-input {
+    width: 241px;
+    height: 30px;
+    position: relative;
+    background-color: #404864;
+    color: white;   
+    margin-left: 620px;
+}
+
+.header__search-icon {
+    position: absolute;
+    margin: 2px 829px;
+}
+
+.header__lang-select {
+    width: 165px;
+    height: 30px;
+    color: white;
+    margin-left: 50px;
+    background-color: #00000080;
+}
+
+
+.hero {
+    width: 100%;
+    height: 650px;
+    background-image: url(Bg\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.carousel {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.carousel__inner {
+    width: 100px;
+    object-fit: cover;
+}
+.carousel img {
+    margin: 0 auto;
+    width: 500px;
+}
+
+
+.updates {
+    color: white;
+}
+.updates__title {
+    margin-left: 620px;
+}
+
+.article {
+    width: 1421px;
+    height: 1000px;
+    margin-left: 50px;
+    background-color: #1B1E27;
+}
+
+.article__item {
+    margin: 0 345px;
+}
+
+.article__title {
+    padding-top: 61px;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.article__title--spaced {
+    padding-top: 142px;
+}
+
+.article__content {
+    display: flex;
+    margin-top: 30px;
+}
+
+.article__text {
+    font-size: 14px;
+    padding-left: 17px;
+    color: #BFBFBF;
+    width: 323px;
+}
+
+
+.footer {
+    width: 70px;
+   background-color: #272C3D;
+}
+
+.footer__wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.footer__logo {
+    margin-left: 47px;
+    margin-top: 22px;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 28px;
+    margin-left: 950px;
+}
+
+.footer__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+
+.footer__nav-link {
+    padding-top: 21px;
+    text-decoration: none !important;
+    color: inherit;
+
+}
+
+.footer__nav-link >span {
+    color: orange;
+}
+
